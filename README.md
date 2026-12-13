@@ -147,10 +147,8 @@ Matriseva is a collaborative project developed and improved through the efforts 
 - **Dia Khurmi** – Project contributor.
   [GitHub Profile](https://github.com/diakhurmi)
 
-  - **Deepanshu Kapil** – Project contributor.
+- **Deepanshu Kapil** – Project contributor.
   [GitHub Profile](https://github.com/deepanshu-kapil)
-
-For further details about individual contributions and project updates, please refer to the repository's commit history.
 
 ---
 </div>
