@@ -137,15 +137,20 @@ JWT_SECRET=
 
 <div align="center">
 
-## 👩‍💻 Contributors
+## 👥 Project Contributors
 
-- **Aanvi02** – Original project author
-  GitHub: https://github.com/Aanvi02
+Matriseva is a collaborative project developed and improved through the efforts of its contributors. Credit is given to the original project author and those who have contributed to its development.
 
-- **Dia Khurmi** – Project contributor
-  GitHub: https://github.com/diakhurmi
-### My Contributions
-- Worked on project development and improvements.
-- Contributed to the existing codebase.
-- Assisted in enhancing project functionality.
+- **Aanvi02** – Original project author.
+  [GitHub Profile](https://github.com/Aanvi02)
+
+- **Dia Khurmi** – Project contributor.
+  [GitHub Profile](https://github.com/diakhurmi)
+
+  - **Deepanshu Kapil** – Project contributor.
+  [GitHub Profile](https://github.com/deepanshu-kapil)
+
+For further details about individual contributions and project updates, please refer to the repository's commit history.
+
+---
 </div>
