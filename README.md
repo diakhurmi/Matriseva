@@ -137,6 +137,15 @@ JWT_SECRET=
 
 <div align="center">
 
-(https://github.com/Aanvi02)**
+## 👩‍💻 Contributors
 
+- **Aanvi02** – Original project author
+  GitHub: https://github.com/Aanvi02
+
+- **Dia Khurmi** – Project contributor
+  GitHub: https://github.com/diakhurmi
+### My Contributions
+- Worked on project development and improvements.
+- Contributed to the existing codebase.
+- Assisted in enhancing project functionality.
 </div>
